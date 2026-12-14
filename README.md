@@ -1,5 +1,11 @@
 # The Honest Excuse
 
+[![make.fun bounty](https://make.fun/badge/u-jackxyz72-the-honest-excuse-edcdb268.svg)](https://make.fun/bounty/u-jackxyz72-the-honest-excuse-edcdb268)
+[![rank](https://make.fun/badge/u-jackxyz72-the-honest-excuse-edcdb268/Zhang-7706/honest-excuse-entry/rank.svg)](https://make.fun/bounty/u-jackxyz72-the-honest-excuse-edcdb268)
+[![reward](https://make.fun/badge/u-jackxyz72-the-honest-excuse-edcdb268/Zhang-7706/honest-excuse-entry/reward.svg)](https://make.fun/bounty/u-jackxyz72-the-honest-excuse-edcdb268)
+
+[make.fun bounty](https://make.fun/bounty/u-jackxyz72-the-honest-excuse-edcdb268)
+
 > Honestly? Monday I did the easy 10%, posted 'great progress!' in the team channel, then spent four days protecting that lie instead of doing the other 90% — so it's still 10%, just better documented.
 
 ## Why it works
